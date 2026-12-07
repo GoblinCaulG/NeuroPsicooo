@@ -1,0 +1,19 @@
+SITE NEUROPSICO - Brenda Ferreira, Neuropsicopedagoga
+=====================================================
+
+COMO RODAR NO XAMPP
+1. Esta pasta precisa estar em: C:\xampp\htdocs\NeuroPsico
+2. Abra o XAMPP Control Panel e clique em Start no Apache e no MySQL
+3. No navegador, abra: http://localhost/NeuroPsico/instalar.php
+   (cria o banco "neuropsico", as tabelas e os dados de exemplo)
+4. Depois é só usar: http://localhost/NeuroPsico/
+
+Se preferir, dá pra importar o arquivo banco/neuropsico.sql pelo phpMyAdmin.
+
+LOGINS DE TESTE
+- Neuropsicopedagoga: brenda@neuropsico.com / admin123
+- Responsável:        maria@email.com       / 123456
+
+Se o MySQL do seu XAMPP tiver senha, troque em config/conexao.php e instalar.php.
+
+Roteiro da apresentação de 30 min: ROTEIRO-APRESENTACAO.md
